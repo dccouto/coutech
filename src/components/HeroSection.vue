@@ -17,7 +17,6 @@
 
     <div class="container hero-content">
       <img class="brand-hero-logo" src="/brand/coutech-logo-on-dark.png" alt="Coutech" width="320" height="94" />
-      <p class="name-origin">Couto + Tech</p>
       <h1 class="headline">Construção de apps sob demanda e outsourcing de TI.</h1>
       <p class="support">
         A Coutech entrega produtos digitais e times especializados para empresas
@@ -145,17 +144,8 @@ export default {
 .brand-hero-logo {
   width: min(320px, 78vw);
   height: auto;
-  margin-bottom: 0.85rem;
+  margin-bottom: 1.25rem;
   filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.35));
-}
-
-.name-origin {
-  margin: 0 0 1rem;
-  color: var(--cyan-soft);
-  font-size: 0.9rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
 }
 
 .headline {

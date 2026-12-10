@@ -1,7 +1,5 @@
 # Coutech — Brand Kit
 
-Identidade visual baseada em **Couto + Tech**.
-
 ## Cores
 
 | Nome | Hex | Uso |
@@ -30,11 +28,11 @@ Identidade visual baseada em **Couto + Tech**.
 - `avatar-whatsapp-coutech.jpg`
 
 ### Capas e banners
-- `capa-linkedin-empresa-1128x191.jpg` — capa página empresa LinkedIn
-- `capa-linkedin-perfil-1584x396.jpg` — capa perfil LinkedIn
+- `capa-linkedin-empresa-1128x191.jpg`
+- `capa-linkedin-perfil-1584x396.jpg`
 - `banner-web-1500x500.jpg`
 - `banner-apresentacao-1920x1080.jpg`
-- `social-og-1200x630.jpg` — compartilhamento social
+- `social-og-1200x630.jpg`
 
 ### Referência
 - `paleta-cores-coutech.jpg`
@@ -43,4 +41,4 @@ Identidade visual baseada em **Couto + Tech**.
 1. Não distorcer a logo.
 2. Em fundo escuro, use a versão `on-dark`.
 3. Mantenha área de respiro ao redor do ícone.
-4. Prefira navy + cyan; evite trocar o cyan por verde/teal.
+4. Prefira navy + cyan.

@@ -10,9 +10,8 @@
           comunicação direta.
         </p>
         <p class="about-text">
-          O nome Coutech une Couto e Tech: a origem familiar com o foco em
-          tecnologia. Trabalhamos com o que cada projeto exige — o importante é
-          entregar o app certo e o time certo para o seu desafio.
+          Trabalhamos com o que cada projeto exige — o importante é entregar o
+          app certo e o time certo para o seu desafio.
         </p>
         <div class="about-actions">
           <a
