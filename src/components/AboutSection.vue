@@ -10,18 +10,23 @@
           comunicação direta.
         </p>
         <p class="about-text">
-          Trabalhamos com o que cada projeto exige — sem amarrar a solução a uma
-          única ferramenta. O importante é entregar o app certo e o time certo
-          para o seu desafio.
+          O nome Coutech une Couto e Tech: a origem familiar com o foco em
+          tecnologia. Trabalhamos com o que cada projeto exige — o importante é
+          entregar o app certo e o time certo para o seu desafio.
         </p>
-        <a
-          class="linkedin-link"
-          :href="linkedinUrl"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Ver a Coutech no LinkedIn
-        </a>
+        <div class="about-actions">
+          <a
+            class="linkedin-link"
+            :href="linkedinUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver a Coutech no LinkedIn
+          </a>
+          <a class="brand-kit-link" href="/brand-kit/coutech-brand-kit.zip" download>
+            Baixar pacote da identidade visual
+          </a>
+        </div>
       </div>
 
       <aside class="about-panel reveal" aria-label="Diferenciais">
@@ -67,16 +72,24 @@ export default {
   line-height: 1.7;
 }
 
-.linkedin-link {
-  display: inline-flex;
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
   margin-top: 1.4rem;
+}
+
+.linkedin-link,
+.brand-kit-link {
+  display: inline-flex;
   color: var(--cyan);
   font-weight: 700;
-  border-bottom: 1px solid rgba(24, 156, 192, 0.35);
+  border-bottom: 1px solid rgba(31, 168, 212, 0.35);
   transition: color 160ms ease, border-color 160ms ease;
 }
 
-.linkedin-link:hover {
+.linkedin-link:hover,
+.brand-kit-link:hover {
   color: var(--navy);
   border-bottom-color: var(--navy);
 }
