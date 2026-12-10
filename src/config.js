@@ -10,7 +10,6 @@ export const siteConfig = {
     'Olá, Coutech! Quero conversar sobre apps sob demanda ou outsourcing de TI.',
   email: 'contato@coutech.com.br',
   linkedinUrl: 'https://www.linkedin.com/company/coutech',
-  brandKitUrl: '/brand-kit/coutech-brand-kit.zip',
   city: 'Petrópolis, RJ',
 }
 

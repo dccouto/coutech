@@ -8,7 +8,6 @@
       <div class="footer-links">
         <a :href="whatsappUrl" target="_blank" rel="noopener noreferrer">WhatsApp</a>
         <a :href="linkedinUrl" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="/brand-kit/coutech-brand-kit.zip" download>Baixar identidade visual</a>
         <a :href="`mailto:${email}`">{{ email }}</a>
       </div>
       <p class="footer-meta">© {{ year }} Coutech. Todos os direitos reservados.</p>

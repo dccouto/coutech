@@ -13,19 +13,14 @@
           Trabalhamos com o que cada projeto exige — o importante é entregar o
           app certo e o time certo para o seu desafio.
         </p>
-        <div class="about-actions">
-          <a
-            class="linkedin-link"
-            :href="linkedinUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Ver a Coutech no LinkedIn
-          </a>
-          <a class="brand-kit-link" href="/brand-kit/coutech-brand-kit.zip" download>
-            Baixar pacote da identidade visual
-          </a>
-        </div>
+        <a
+          class="linkedin-link"
+          :href="linkedinUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver a Coutech no LinkedIn
+        </a>
       </div>
 
       <aside class="about-panel reveal" aria-label="Diferenciais">
@@ -71,24 +66,16 @@ export default {
   line-height: 1.7;
 }
 
-.about-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem 1.5rem;
-  margin-top: 1.4rem;
-}
-
-.linkedin-link,
-.brand-kit-link {
+.linkedin-link {
   display: inline-flex;
+  margin-top: 1.4rem;
   color: var(--cyan);
   font-weight: 700;
   border-bottom: 1px solid rgba(31, 168, 212, 0.35);
   transition: color 160ms ease, border-color 160ms ease;
 }
 
-.linkedin-link:hover,
-.brand-kit-link:hover {
+.linkedin-link:hover {
   color: var(--navy);
   border-bottom-color: var(--navy);
 }
