@@ -5,7 +5,7 @@
 export const siteConfig = {
   brand: 'Coutech',
   tagline: 'Apps sob demanda e outsourcing de TI',
-  whatsappNumber: '5524981125023',
+  whatsappNumber: '5524992590286',
   whatsappMessage:
     'Olá, Coutech! Quero conversar sobre apps sob demanda ou outsourcing de TI.',
   email: 'contato@coutech.com.br',

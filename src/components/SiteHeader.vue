@@ -2,7 +2,7 @@
   <header class="header" :class="{ 'is-scrolled': scrolled }">
     <div class="container header-inner">
       <a class="brand" href="#topo" aria-label="Coutech — início">
-        <img class="brand-logo" src="/brand/coutech-logo.png" alt="Coutech" width="148" height="40" />
+        <img class="brand-logo" src="/brand/coutech-logo.png" alt="Coutech" width="168" height="48" />
       </a>
 
       <nav class="nav" aria-label="Principal">
@@ -80,7 +80,7 @@ export default {
 }
 
 .brand-logo {
-  height: 40px;
+  height: 42px;
   width: auto;
 }
 

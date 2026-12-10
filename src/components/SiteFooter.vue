@@ -2,7 +2,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand-block">
-        <img class="footer-logo" src="/brand/coutech-logo.png" alt="Coutech" width="140" height="38" />
+        <img class="footer-logo" src="/brand/coutech-logo.png" alt="Coutech" width="156" height="46" />
         <p class="footer-copy">{{ tagline }}</p>
       </div>
       <div class="footer-links">

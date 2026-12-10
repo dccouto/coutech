@@ -16,7 +16,7 @@
     </div>
 
     <div class="container hero-content">
-      <img class="brand-hero-logo" src="/brand/coutech-logo.png" alt="Coutech" width="280" height="76" />
+      <img class="brand-hero-logo" src="/brand/coutech-logo.png" alt="Coutech" width="320" height="94" />
       <h1 class="headline">Construção de apps sob demanda e outsourcing de TI.</h1>
       <p class="support">
         A Coutech entrega produtos digitais e times especializados para empresas
@@ -142,7 +142,7 @@ export default {
 }
 
 .brand-hero-logo {
-  width: min(280px, 72vw);
+  width: min(320px, 78vw);
   height: auto;
   margin-bottom: 1.25rem;
   filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.35));
