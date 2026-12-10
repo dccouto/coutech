@@ -16,6 +16,14 @@ npm run build
 npm run preview
 ```
 
+## GitHub Pages
+
+O site publica automaticamente em:
+
+**https://dccouto.github.io/coutech/**
+
+via o workflow `.github/workflows/deploy-pages.yml` a cada push na `main`.
+
 ## Configuração
 
 Edite `src/config.js` para ajustar WhatsApp, e-mail e LinkedIn:
