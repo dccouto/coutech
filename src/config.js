@@ -4,12 +4,13 @@
  */
 export const siteConfig = {
   brand: 'Coutech',
-  tagline: 'Tecnologia que aproxima clientes',
-  whatsappNumber: '5511999999999',
+  tagline: 'Apps sob demanda e outsourcing de TI',
+  whatsappNumber: '5524981125023',
   whatsappMessage:
-    'Olá, Coutech! Quero conversar sobre um projeto para o meu negócio.',
+    'Olá, Coutech! Quero conversar sobre apps sob demanda ou outsourcing de TI.',
   email: 'contato@coutech.com.br',
-  city: 'Brasil',
+  linkedinUrl: 'https://www.linkedin.com/company/coutech',
+  city: 'Petrópolis, RJ',
 }
 
 export function buildWhatsAppUrl(customMessage) {

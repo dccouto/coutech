@@ -3,10 +3,10 @@
     <div class="container">
       <div class="intro reveal">
         <p class="section-kicker">Serviços</p>
-        <h2 class="section-title">O que a Coutech entrega para o seu negócio</h2>
+        <h2 class="section-title">Apps sob demanda e outsourcing de TI</h2>
         <p class="section-lead">
-          Do primeiro contato ao fechamento: páginas e sistemas pensados para
-          gerar confiança e conversão.
+          Do produto digital ao reforço do seu time: montamos a solução certa
+          para o momento do seu negócio.
         </p>
       </div>
 
@@ -35,24 +35,24 @@ export default {
     return {
       services: [
         {
-          title: 'Sites institucionais',
+          title: 'Construção de apps sob demanda',
           description:
-            'Presença digital limpa e profissional para apresentar sua empresa e captar leads com clareza.',
+            'Criamos aplicativos e sistemas sob medida, do briefing à publicação, alinhados ao objetivo do seu negócio.',
         },
         {
-          title: 'Landing pages de conversão',
+          title: 'Outsourcing de TI',
           description:
-            'Páginas focadas em uma oferta, com mensagem direta e chamada para ação via WhatsApp.',
+            'Disponibilizamos profissionais e squads para acelerar projetos, reduzir gargalos e manter a operação em dia.',
         },
         {
-          title: 'Sistemas sob medida',
+          title: 'Evolução de produtos digitais',
           description:
-            'Fluxos internos, painéis e automações que organizam operação e reduzem trabalho manual.',
+            'Melhoramos o que você já tem: novas funcionalidades, performance, experiência e estabilidade contínua.',
         },
         {
-          title: 'Manutenção e evolução',
+          title: 'Parceria e suporte contínuo',
           description:
-            'Ajustes, melhorias e suporte contínuo para o site acompanhar o crescimento do negócio.',
+            'Acompanhamos o produto depois da entrega, com manutenção, ajustes e roadmap de crescimento.',
         },
       ],
     }
@@ -83,7 +83,7 @@ export default {
 }
 
 .service-index {
-  color: var(--aqua-deep);
+  color: var(--cyan);
   font-family: var(--font-display);
   font-size: 1.1rem;
   font-weight: 700;
@@ -92,7 +92,7 @@ export default {
 
 .service-item h3 {
   margin: 0;
-  color: var(--ink);
+  color: var(--navy);
   font-family: var(--font-display);
   font-size: 1.35rem;
   font-weight: 700;

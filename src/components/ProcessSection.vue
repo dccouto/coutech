@@ -3,10 +3,10 @@
     <div class="container">
       <div class="intro reveal">
         <p class="section-kicker">Como funciona</p>
-        <h2 class="section-title">Do briefing ao WhatsApp do cliente</h2>
+        <h2 class="section-title">Do diagnóstico à entrega em produção</h2>
         <p class="section-lead">
-          Um processo curto e transparente, pensado para empresas que precisam
-          de resultado sem burocracia.
+          Um fluxo direto para você entender prazo, escopo e valor — sem
+          surpresas no meio do caminho.
         </p>
       </div>
 
@@ -33,24 +33,24 @@ export default {
     return {
       steps: [
         {
-          title: 'Conversa rápida',
+          title: 'Entendimento',
           description:
-            'Você conta o objetivo no WhatsApp. Entendemos o negócio, o público e a prioridade.',
+            'Você conta a necessidade no WhatsApp. Mapeamos objetivo, prazo e o modelo ideal: app sob demanda ou outsourcing.',
         },
         {
-          title: 'Proposta objetiva',
+          title: 'Proposta clara',
           description:
-            'Montamos escopo, prazo e investimento com clareza — sem pacotes genéricos.',
+            'Apresentamos escopo, investimento e forma de trabalho com transparência — alinhada ao resultado esperado.',
         },
         {
-          title: 'Construção e revisão',
+          title: 'Construção conjunta',
           description:
-            'Entregamos em etapas curtas para você validar texto, visual e fluxo de contato.',
+            'Entregamos em ciclos curtos, com validação contínua, para o produto evoluir no ritmo do negócio.',
         },
         {
-          title: 'Publicação e captação',
+          title: 'Operação e escala',
           description:
-            'O site sobe pronto para receber clientes, com WhatsApp integrado e mensagens certas.',
+            'Publicamos, acompanhamos e seguimos próximos para manutenção, melhorias e crescimento.',
         },
       ],
     }
@@ -61,8 +61,8 @@ export default {
 <style scoped>
 .process {
   background:
-    linear-gradient(180deg, rgba(31, 168, 160, 0.06), transparent 40%),
-    rgba(255, 255, 255, 0.55);
+    linear-gradient(180deg, rgba(24, 156, 192, 0.07), transparent 42%),
+    rgba(255, 255, 255, 0.58);
 }
 
 .intro {
@@ -80,8 +80,8 @@ export default {
 
 .step {
   padding: 1.35rem 1.2rem 1.45rem;
-  border-top: 3px solid var(--aqua);
-  background: rgba(255, 255, 255, 0.72);
+  border-top: 3px solid var(--cyan);
+  background: rgba(255, 255, 255, 0.78);
 }
 
 .step-num {
@@ -92,15 +92,15 @@ export default {
   height: 2rem;
   margin-bottom: 1rem;
   border-radius: 8px;
-  background: rgba(31, 168, 160, 0.12);
-  color: var(--aqua-deep);
+  background: rgba(24, 156, 192, 0.12);
+  color: var(--cyan);
   font-family: var(--font-display);
   font-weight: 800;
 }
 
 .step h3 {
   margin: 0;
-  color: var(--ink);
+  color: var(--navy);
   font-family: var(--font-display);
   font-size: 1.2rem;
   letter-spacing: -0.02em;

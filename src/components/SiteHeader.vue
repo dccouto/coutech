@@ -2,14 +2,14 @@
   <header class="header" :class="{ 'is-scrolled': scrolled }">
     <div class="container header-inner">
       <a class="brand" href="#topo" aria-label="Coutech — início">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-name">Coutech</span>
+        <img class="brand-logo" src="/brand/coutech-logo.png" alt="Coutech" width="148" height="40" />
       </a>
 
       <nav class="nav" aria-label="Principal">
         <a href="#servicos">Serviços</a>
         <a href="#processo">Como funciona</a>
         <a href="#sobre">Sobre</a>
+        <a :href="linkedinUrl" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </nav>
 
       <a class="btn btn-primary header-cta" :href="whatsappUrl" target="_blank" rel="noopener noreferrer">
@@ -20,7 +20,7 @@
 </template>
 
 <script>
-import { buildWhatsAppUrl } from '../config'
+import { buildWhatsAppUrl, siteConfig } from '../config'
 
 export default {
   name: 'SiteHeader',
@@ -28,6 +28,7 @@ export default {
     return {
       scrolled: false,
       whatsappUrl: buildWhatsAppUrl(),
+      linkedinUrl: siteConfig.linkedinUrl,
     }
   },
   mounted() {
@@ -59,10 +60,10 @@ export default {
 }
 
 .header.is-scrolled {
-  background: rgba(247, 250, 251, 0.9);
+  background: rgba(247, 251, 253, 0.92);
   border-bottom-color: var(--line);
   backdrop-filter: blur(12px);
-  box-shadow: 0 8px 24px rgba(10, 37, 64, 0.05);
+  box-shadow: 0 8px 24px rgba(0, 48, 72, 0.06);
 }
 
 .header-inner {
@@ -76,23 +77,11 @@ export default {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
 }
 
-.brand-mark {
-  width: 1.1rem;
-  height: 1.1rem;
-  border-radius: 999px;
-  background: linear-gradient(135deg, var(--aqua), #7fd6cf);
-  box-shadow: 0 0 0 4px rgba(31, 168, 160, 0.15);
-}
-
-.brand-name {
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  font-weight: 800;
-  letter-spacing: -0.04em;
+.brand-logo {
+  height: 40px;
+  width: auto;
 }
 
 .nav {
@@ -109,7 +98,7 @@ export default {
 }
 
 .nav a:hover {
-  color: var(--ink);
+  color: var(--navy);
 }
 
 .header-cta {
@@ -118,13 +107,17 @@ export default {
   font-size: 0.92rem;
 }
 
-@media (max-width: 860px) {
+@media (max-width: 900px) {
   .nav {
     display: none;
   }
 }
 
 @media (max-width: 520px) {
+  .brand-logo {
+    height: 34px;
+  }
+
   .header-cta {
     padding-inline: 0.85rem;
     font-size: 0.85rem;

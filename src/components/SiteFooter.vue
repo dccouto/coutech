@@ -1,12 +1,13 @@
 <template>
   <footer class="footer">
     <div class="container footer-inner">
-      <div>
-        <p class="footer-brand">Coutech</p>
+      <div class="footer-brand-block">
+        <img class="footer-logo" src="/brand/coutech-logo.png" alt="Coutech" width="140" height="38" />
         <p class="footer-copy">{{ tagline }}</p>
       </div>
       <div class="footer-links">
         <a :href="whatsappUrl" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a :href="linkedinUrl" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a :href="`mailto:${email}`">{{ email }}</a>
       </div>
       <p class="footer-meta">© {{ year }} Coutech. Todos os direitos reservados.</p>
@@ -24,6 +25,7 @@ export default {
       year: new Date().getFullYear(),
       tagline: siteConfig.tagline,
       email: siteConfig.email,
+      linkedinUrl: siteConfig.linkedinUrl,
       whatsappUrl: buildWhatsAppUrl(),
     }
   },
@@ -34,7 +36,7 @@ export default {
 .footer {
   padding: 2.5rem 0 2rem;
   border-top: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.5);
 }
 
 .footer-inner {
@@ -42,17 +44,18 @@ export default {
   gap: 1.25rem;
 }
 
-.footer-brand {
-  margin: 0;
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  font-weight: 800;
-  letter-spacing: -0.04em;
+.footer-brand-block {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.footer-logo {
+  height: 38px;
+  width: auto;
 }
 
 .footer-copy {
-  margin: 0.35rem 0 0;
+  margin: 0;
   color: var(--muted);
 }
 
@@ -63,12 +66,12 @@ export default {
 }
 
 .footer-links a {
-  color: var(--ink-soft);
+  color: var(--navy-mid);
   font-weight: 600;
 }
 
 .footer-links a:hover {
-  color: var(--aqua-deep);
+  color: var(--cyan);
 }
 
 .footer-meta {

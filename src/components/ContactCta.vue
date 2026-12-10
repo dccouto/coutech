@@ -4,10 +4,10 @@
       <div class="cta-panel reveal">
         <div>
           <p class="section-kicker light">Próximo passo</p>
-          <h2>Pronto para captar mais clientes com a Coutech?</h2>
+          <h2>Vamos construir seu app ou reforçar seu time de TI?</h2>
           <p>
-            Fale agora no WhatsApp. Em poucos minutos alinhamos objetivo,
-            prazo e a melhor abordagem para o seu negócio.
+            Fale com a Coutech no WhatsApp. Em poucos minutos alinhamos o
+            melhor caminho: projeto sob demanda ou outsourcing.
           </p>
         </div>
         <a class="btn btn-primary" :href="whatsappUrl" target="_blank" rel="noopener noreferrer">
@@ -26,7 +26,7 @@ export default {
   data() {
     return {
       whatsappUrl: buildWhatsAppUrl(
-        'Olá, Coutech! Quero começar um projeto para captar mais clientes.',
+        'Olá, Coutech! Quero falar sobre apps sob demanda ou outsourcing de TI.',
       ),
     }
   },
@@ -43,17 +43,17 @@ export default {
   border-radius: var(--radius);
   color: var(--white);
   background:
-    radial-gradient(600px 220px at 90% 10%, rgba(31, 168, 160, 0.35), transparent 55%),
-    linear-gradient(135deg, #0a2540 0%, #123550 55%, #0f3d45 100%);
+    radial-gradient(600px 220px at 90% 10%, rgba(24, 156, 192, 0.35), transparent 55%),
+    linear-gradient(135deg, #001824 0%, #003048 55%, #0a4a5c 100%);
 }
 
 .section-kicker.light {
-  color: #8fdad4;
+  color: var(--cyan-soft);
 }
 
 .cta-panel h2 {
   margin: 0;
-  max-width: 16ch;
+  max-width: 18ch;
   font-family: var(--font-display);
   font-size: clamp(1.7rem, 3.5vw, 2.4rem);
   line-height: 1.1;
@@ -63,7 +63,7 @@ export default {
 .cta-panel p {
   margin: 0.9rem 0 0;
   max-width: 42ch;
-  color: rgba(255, 255, 255, 0.78);
+  color: rgba(232, 246, 250, 0.78);
   line-height: 1.6;
 }
 

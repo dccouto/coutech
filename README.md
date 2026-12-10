@@ -1,12 +1,6 @@
 # Coutech
 
-Site institucional da **Coutech** para captar clientes — feito em **Vue.js 3** com **Options API** (padrão Vue 2) e contato direto via **WhatsApp**.
-
-## O que tem no site
-
-- Hero com marca em destaque e CTA de orçamento
-- Serviços, processo e diferenciais
-- Botões e botão flutuante que abrem o WhatsApp com mensagem pronta
+Site institucional da **Coutech** — construção de apps sob demanda e outsourcing de TI. Feito em Vue.js 3 com Options API e contato via WhatsApp.
 
 ## Como rodar
 
@@ -22,13 +16,10 @@ npm run build
 npm run preview
 ```
 
-## Configurar o WhatsApp
+## Configuração
 
-Edite `src/config.js`:
+Edite `src/config.js` para ajustar WhatsApp, e-mail e LinkedIn:
 
-```js
-whatsappNumber: '5511999999999', // DDI + DDD + número, só dígitos
-whatsappMessage: 'Olá, Coutech! Quero conversar sobre um projeto.',
-```
-
-Troque também o e-mail em `siteConfig.email` se quiser.
+- `whatsappNumber` — DDI + DDD + número, só dígitos
+- `linkedinUrl` — página da empresa
+- `email` — contato comercial

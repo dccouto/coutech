@@ -3,22 +3,24 @@
     <div class="hero-media" aria-hidden="true">
       <img
         class="hero-photo"
-        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1800&q=80"
+        src="/brand/coutech-cover.jpg"
         alt=""
-        width="1800"
-        height="1200"
+        width="1128"
+        height="191"
       />
       <div class="hero-shade"></div>
+      <div class="circuit-line line-a"></div>
+      <div class="circuit-line line-b"></div>
       <div class="float-orb orb-a"></div>
       <div class="float-orb orb-b"></div>
     </div>
 
     <div class="container hero-content">
-      <p class="brand-hero">Coutech</p>
-      <h1 class="headline">Sites e sistemas que convertem visitantes em clientes.</h1>
+      <img class="brand-hero-logo" src="/brand/coutech-logo.png" alt="Coutech" width="280" height="76" />
+      <h1 class="headline">Construção de apps sob demanda e outsourcing de TI.</h1>
       <p class="support">
-        Desenvolvemos presença digital profissional para empresas que querem
-        atrair, atender e fechar negócios com mais clareza.
+        A Coutech entrega produtos digitais e times especializados para empresas
+        que precisam evoluir com velocidade, qualidade e parceria de longo prazo.
       </p>
       <div class="cta-row">
         <a class="btn btn-primary" :href="whatsappUrl" target="_blank" rel="noopener noreferrer">
@@ -43,7 +45,7 @@ export default {
   data() {
     return {
       whatsappUrl: buildWhatsAppUrl(
-        'Olá, Coutech! Vi o site e quero um orçamento para o meu negócio.',
+        'Olá, Coutech! Quero um orçamento de app sob demanda ou outsourcing de TI.',
       ),
     }
   },
@@ -58,6 +60,7 @@ export default {
   align-items: end;
   overflow: hidden;
   color: var(--white);
+  background: var(--navy-deep);
 }
 
 .hero-media {
@@ -69,7 +72,9 @@ export default {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.04);
+  object-position: center;
+  transform: scale(1.08);
+  filter: saturate(1.15) contrast(1.05);
   animation: hero-zoom 14s ease-out forwards;
 }
 
@@ -77,32 +82,53 @@ export default {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(7, 24, 40, 0.88) 0%, rgba(7, 24, 40, 0.62) 48%, rgba(7, 24, 40, 0.35) 100%),
-    linear-gradient(180deg, rgba(7, 24, 40, 0.25) 0%, rgba(7, 24, 40, 0.75) 100%);
+    linear-gradient(105deg, rgba(0, 24, 36, 0.92) 0%, rgba(0, 48, 72, 0.78) 46%, rgba(0, 24, 36, 0.55) 100%),
+    linear-gradient(180deg, rgba(0, 24, 36, 0.2) 0%, rgba(0, 24, 36, 0.82) 100%);
+}
+
+.circuit-line {
+  position: absolute;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan-soft), transparent);
+  opacity: 0.45;
+  animation: circuit-flow 4.5s ease-in-out infinite;
+}
+
+.line-a {
+  width: 42%;
+  top: 28%;
+  right: 8%;
+}
+
+.line-b {
+  width: 28%;
+  top: 58%;
+  right: 18%;
+  animation-delay: -1.6s;
 }
 
 .float-orb {
   position: absolute;
   border-radius: 999px;
   filter: blur(2px);
-  opacity: 0.55;
+  opacity: 0.45;
   animation: drift 9s ease-in-out infinite alternate;
 }
 
 .orb-a {
   width: 180px;
   height: 180px;
-  right: 12%;
-  top: 18%;
-  background: rgba(31, 168, 160, 0.35);
+  right: 10%;
+  top: 16%;
+  background: rgba(24, 156, 192, 0.28);
 }
 
 .orb-b {
   width: 110px;
   height: 110px;
-  right: 28%;
-  bottom: 22%;
-  background: rgba(255, 255, 255, 0.18);
+  right: 26%;
+  bottom: 20%;
+  background: rgba(111, 197, 219, 0.18);
   animation-duration: 11s;
   animation-delay: -2s;
 }
@@ -115,29 +141,27 @@ export default {
   animation: rise-in 900ms ease both;
 }
 
-.brand-hero {
-  margin: 0 0 1rem;
-  font-family: var(--font-display);
-  font-size: clamp(2.8rem, 8vw, 5.4rem);
-  font-weight: 800;
-  letter-spacing: -0.05em;
-  line-height: 0.95;
+.brand-hero-logo {
+  width: min(280px, 72vw);
+  height: auto;
+  margin-bottom: 1.25rem;
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.35));
 }
 
 .headline {
   margin: 0;
   max-width: 16ch;
   font-family: var(--font-display);
-  font-size: clamp(1.55rem, 3.4vw, 2.35rem);
+  font-size: clamp(1.7rem, 3.8vw, 2.55rem);
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.12;
   letter-spacing: -0.03em;
 }
 
 .support {
   margin: 1.15rem 0 0;
-  max-width: 38ch;
-  color: rgba(255, 255, 255, 0.82);
+  max-width: 40ch;
+  color: rgba(232, 246, 250, 0.86);
   font-size: 1.05rem;
   line-height: 1.65;
 }
@@ -151,10 +175,10 @@ export default {
 
 @keyframes hero-zoom {
   from {
-    transform: scale(1.08);
+    transform: scale(1.14);
   }
   to {
-    transform: scale(1);
+    transform: scale(1.02);
   }
 }
 
@@ -164,6 +188,18 @@ export default {
   }
   to {
     transform: translateY(18px);
+  }
+}
+
+@keyframes circuit-flow {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: translateX(0);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateX(12px);
   }
 }
 
@@ -181,7 +217,6 @@ export default {
 @media (max-width: 720px) {
   .hero {
     min-height: calc(100svh - var(--header-h));
-    align-items: end;
   }
 
   .hero-content {

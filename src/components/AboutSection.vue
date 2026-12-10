@@ -3,15 +3,25 @@
     <div class="container about-grid">
       <div class="about-copy reveal">
         <p class="section-kicker">Sobre a Coutech</p>
-        <h2 class="section-title">Tecnologia com foco em negócio, não em jargão</h2>
+        <h2 class="section-title">Parceira de tecnologia para empresas que precisam executar</h2>
         <p class="section-lead">
-          A Coutech nasceu para ajudar empresas a terem uma presença digital que
-          trabalha de verdade: atrai, explica e conduz o cliente até o contato.
+          Somos uma empresa de construção de apps sob demanda e outsourcing de
+          TI. Atuamos com foco em resultado: produto no ar, time alinhado e
+          comunicação direta.
         </p>
         <p class="about-text">
-          Trabalhamos com Vue.js, design limpo e mensagens claras. Cada projeto
-          é feito sob medida — do site institucional à landing que vende.
+          Trabalhamos com o que cada projeto exige — sem amarrar a solução a uma
+          única ferramenta. O importante é entregar o app certo e o time certo
+          para o seu desafio.
         </p>
+        <a
+          class="linkedin-link"
+          :href="linkedinUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver a Coutech no LinkedIn
+        </a>
       </div>
 
       <aside class="about-panel reveal" aria-label="Diferenciais">
@@ -25,14 +35,17 @@
 </template>
 
 <script>
+import { siteConfig } from '../config'
+
 export default {
   name: 'AboutSection',
   data() {
     return {
+      linkedinUrl: siteConfig.linkedinUrl,
       highlights: [
-        { value: 'Vue 3', label: 'Stack moderna e estável' },
-        { value: 'WhatsApp', label: 'Contato direto com o cliente' },
-        { value: 'Sob medida', label: 'Sem template genérico' },
+        { value: 'Apps sob demanda', label: 'Do briefing à publicação' },
+        { value: 'Outsourcing', label: 'Times e especialistas sob medida' },
+        { value: 'Parceria', label: 'Acompanhamento contínuo' },
       ],
     }
   },
@@ -54,6 +67,20 @@ export default {
   line-height: 1.7;
 }
 
+.linkedin-link {
+  display: inline-flex;
+  margin-top: 1.4rem;
+  color: var(--cyan);
+  font-weight: 700;
+  border-bottom: 1px solid rgba(24, 156, 192, 0.35);
+  transition: color 160ms ease, border-color 160ms ease;
+}
+
+.linkedin-link:hover {
+  color: var(--navy);
+  border-bottom-color: var(--navy);
+}
+
 .about-panel {
   display: grid;
   gap: 1rem;
@@ -63,14 +90,14 @@ export default {
   display: grid;
   gap: 0.25rem;
   padding: 1.15rem 1.2rem;
-  border-left: 3px solid var(--aqua);
-  background: rgba(10, 37, 64, 0.04);
+  border-left: 3px solid var(--cyan);
+  background: rgba(0, 48, 72, 0.04);
 }
 
 .highlight strong {
-  color: var(--ink);
+  color: var(--navy);
   font-family: var(--font-display);
-  font-size: 1.45rem;
+  font-size: 1.35rem;
   letter-spacing: -0.03em;
 }
 
